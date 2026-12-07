@@ -58,5 +58,10 @@
     "name": "ReceitaBolo",
     "description": "Projeto ou exercício disponível no GitHub.",
     "url": "https://github.com/antoniacosta25/ReceitaBolo"
+  },
+  {
+    "name": "teste-flutlab",
+    "description": "Projeto ou exercício disponível no GitHub.",
+    "url": "https://github.com/antoniacosta25/teste-flutlab"
   }
 ]
